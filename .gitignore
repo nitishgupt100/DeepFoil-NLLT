@@ -226,3 +226,5 @@ bin/
 
 data/raw/uiuc_raw/
 data/processed/*.npz
+
+data/processed/*.parquet
