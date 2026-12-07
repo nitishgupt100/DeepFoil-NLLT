@@ -230,3 +230,5 @@ data/processed/*.npz
 data/processed/*.parquet
 
 data/raw/shards/
+
+models/*.pkl
