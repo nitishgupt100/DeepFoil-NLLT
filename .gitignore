@@ -232,3 +232,5 @@ data/processed/*.parquet
 data/raw/shards/
 
 models/*.pkl
+
+data/raw/*.parquet
