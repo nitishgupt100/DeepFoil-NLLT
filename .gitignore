@@ -234,3 +234,6 @@ data/raw/shards/
 models/*.pkl
 
 data/raw/*.parquet
+
+models/*.pt
+models/ensemble/*.pt
