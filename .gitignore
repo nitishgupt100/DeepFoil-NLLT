@@ -237,3 +237,5 @@ data/raw/*.parquet
 
 models/*.pt
 models/ensemble/*.pt
+
+models/ablation/
